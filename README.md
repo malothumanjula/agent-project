@@ -4,6 +4,13 @@ Agentic AI Project Generator
 An Agentic AI system that generates, researches, and evaluates AI project ideas for different industries.
 This project uses multiple AI agents, a local LLM via Ollama, and a Gradio UI for interaction.
 
+#problem statement
+
+->Finding suitable AI project ideas for a specific industry is difficult and time-consuming.
+->Users must manually search, research, and compare multiple ideas.
+->Evaluating which idea is the best and most feasible can be challenging.
+->There is a need for a system that can automatically generate, research, and evaluate AI project ideas efficiently.
+
 
 #Project Overview
 
