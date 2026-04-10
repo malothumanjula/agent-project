@@ -33,6 +33,8 @@ Llama3 – language model for evaluation
 Agent-based architecture
 
 #project folder
+
+
 Agentic-project/
 │
 ├── backend/
@@ -49,6 +51,8 @@ Agentic-project/
 │
 ├── requirements.txt
 └── README.md
+
+
 #How to Run
 
 1.Clone the repository
@@ -74,9 +78,12 @@ python main.py
 http://localhost:7860
 Enter an industry name to generate and evaluate AI project ideas.
 
-#here is a sample screen shot about my gradio_ui
-<img width="1798" height="541" alt="image" src="https://github.com/user-attachments/assets/ef4f6582-9fee-4283-ad4e-eee0e27cec37" />
 
+
+#here is a sample screen shot about my gradio_ui
+![UI Screenshot](<img width="1855" height="945" alt="Screenshot 2026-04-09 183030 - Copy" src="https://github.com/user-attachments/assets/a90a278c-c4dd-4119-ab2d-83b63294fd65" />
+)
+![UI Screenshot}.<img width="1811" height="882" alt="Screenshot 2026-04-10 103302" src="https://github.com/user-attachments/assets/caf269ac-d6da-40b7-b400-970650486deb" />
 
 #main commands to include project in github
 git init
